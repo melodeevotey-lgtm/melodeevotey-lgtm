@@ -8,7 +8,7 @@ I am a Year 1 student at CADT studying Cybersecurity, Phnom Penh. I am currently
 * How to use AI tools for research, learning, and productivity
 * How to create and manage a public GitHub portfolio repository using Markdown
 ## Tools I used
-Gemini: drafted, verified, and refined content
-GitHub & GitHub Desktop: created my portfolio repository and tracked commits
+- Gemini: drafted, verified, and refined content
+- GitHub & GitHub Desktop: created my portfolio repository and tracked commits
 ## Contact
 * No professional profile yet
